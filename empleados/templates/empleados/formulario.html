@@ -1,0 +1,13 @@
+{% extends "empleados/base.html" %}
+
+{% block titulo %}Nuevo empleado{% endblock %}
+
+{% block contenido %}
+  <h1>Nuevo empleado</h1>
+
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Guardar</button>
+  </form>
+{% endblock %}
