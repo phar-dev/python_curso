@@ -1,0 +1,22 @@
+{% extends "empleados/base.html" %}
+
+{% block titulo %}Tarjeta de {{ empleado.nombre }}{% endblock %}
+
+{% block contenido %}
+  <h1>Tarjeta de identificación</h1>
+
+  <div class="tarjeta">
+    <div class="iniciales">{{ empleado.nombre|slice:":1" }}{{ empleado.apellido|slice:":1" }}</div>
+    <h2>{{ empleado.nombre }} {{ empleado.apellido }}</h2>
+    <p>{{ empleado.puesto }} · {{ empleado.departamento }}</p>
+    <p><strong>Número:</strong> {{ empleado.numero_empleado }}</p>
+    <p><strong>Correo:</strong> {{ empleado.correo }}</p>
+    <p><strong>Teléfono:</strong> {{ empleado.telefono }}</p>
+    <p><strong>Ingreso:</strong> {{ empleado.fecha_ingreso|date:"d/m/Y" }}</p>
+  </div>
+
+  <p>
+    <a class="boton" href="{% url 'crear' %}">Registrar otro empleado</a>
+    <a href="{% url 'lista' %}">Volver a la lista</a>
+  </p>
+{% endblock %}
