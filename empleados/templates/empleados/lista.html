@@ -1,0 +1,28 @@
+{% extends "empleados/base.html" %}
+
+{% block titulo %}Empleados{% endblock %}
+
+{% block contenido %}
+  <h1>Empleados registrados</h1>
+
+  {% if empleados %}
+    <table>
+      <tr>
+        <th>Número</th>
+        <th>Nombre</th>
+        <th>Puesto</th>
+        <th>Tarjeta</th>
+      </tr>
+      {% for empleado in empleados %}
+        <tr>
+          <td>{{ empleado.numero_empleado }}</td>
+          <td>{{ empleado.nombre }} {{ empleado.apellido }}</td>
+          <td>{{ empleado.puesto }}</td>
+          <td><a href="{% url 'tarjeta' empleado.pk %}">Ver tarjeta</a></td>
+        </tr>
+      {% endfor %}
+    </table>
+  {% else %}
+    <p>Todavía no hay empleados. <a href="{% url 'crear' %}">Registra al primero</a>.</p>
+  {% endif %}
+{% endblock %}

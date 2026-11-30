@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block titulo %}Empleados{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'empleados/estilos.css' %}">
+</head>
+<body>
+  <header>
+    <a href="{% url 'lista' %}">Empleados</a>
+    <a href="{% url 'crear' %}">+ Nuevo empleado</a>
+  </header>
+
+  <main>
+    {% block contenido %}{% endblock %}
+  </main>
+</body>
+</html>
