@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #222;
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: #0b5ed7;
+}
+
+/* Formulario */
+form {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form p {
+  margin: 0 0 12px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 16px;
+  background: #0b5ed7;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.errorlist {
+  color: #b00020;
+}
+
+/* Lista */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Tarjeta */
+.tarjeta {
+  max-width: 380px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.iniciales {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #0b5ed7;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.tarjeta h2 {
+  margin: 0 0 4px;
+}
+
+.tarjeta p {
+  margin: 4px 0;
+}
+
+.boton {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #0b5ed7;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+}
