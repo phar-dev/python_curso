@@ -11,6 +11,7 @@ class Empleado(models.Model):
     correo = models.EmailField()
     telefono = models.CharField(max_length=20)
     fecha_ingreso = models.DateField()
+    foto = models.ImageField(upload_to="avatares/", blank=True, null=True)
 
     def __str__(self):
         # Así se verá el empleado en el admin y en la consola

@@ -11,7 +11,7 @@ def lista_empleados(request):
 
 def crear_empleado(request):
     if request.method == "POST":
-        form = EmpleadoForm(request.POST)
+        form = EmpleadoForm(request.POST, request.FILES)
         if form.is_valid():
             empleado = form.save()
             return redirect("tarjeta", pk=empleado.pk)

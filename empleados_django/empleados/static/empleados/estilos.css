@@ -97,6 +97,14 @@ th, td {
   margin-bottom: 12px;
 }
 
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
 .tarjeta h2 {
   margin: 0 0 4px;
 }

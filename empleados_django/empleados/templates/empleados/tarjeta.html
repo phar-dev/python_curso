@@ -6,7 +6,11 @@
   <h1>Tarjeta de identificación</h1>
 
   <div class="tarjeta">
-    <div class="iniciales">{{ empleado.nombre|slice:":1" }}{{ empleado.apellido|slice:":1" }}</div>
+    {% if empleado.foto %}
+      <img class="avatar" src="{{ empleado.foto.url }}" alt="Foto de {{ empleado.nombre }}">
+    {% else %}
+      <div class="iniciales">{{ empleado.nombre|slice:":1" }}{{ empleado.apellido|slice:":1" }}</div>
+    {% endif %}
     <h2>{{ empleado.nombre }} {{ empleado.apellido }}</h2>
     <p>{{ empleado.puesto }} · {{ empleado.departamento }}</p>
     <p><strong>Número:</strong> {{ empleado.numero_empleado }}</p>
